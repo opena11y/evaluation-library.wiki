@@ -7,10 +7,10 @@ The following are default roles added by the evaluation library for specific ele
 | ------------------     | ------------ |
 | `form[accname]`        | `form`       |
 | `form`                 | `generic`    |
-| `input[type=file]`     | `button`     |
 | `input[type=color]`    | `textbox`    |
 | `input[type=date]`     | `textbox`    |
 | `input[type=datetime-local]` | `textbox`    |
+| `input[type=file]`     | `button`     |
 | `input[type=month]`    | `textbox`    |
 | `input[type=password]` | `textbox`    |
 | `input[type=time]`     | `textbox`    |
