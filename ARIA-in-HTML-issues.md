@@ -1,7 +1,7 @@
 ## Default role changes
 
 Some of the roles for interactive `input` elements do not have a default role in ARIA in HTML specification.
-The following are default roles added by the evaluation library for specific elements, so the evaluation library considers them something that needs to be labelled.
+The following are default roles added by the evaluation library for specific elements, so the evaluation library considers them something that needs to be labelled.  The changes are programmatically added in the `ariaInHtml.js` module.
 
 | Element                | default role |
 | ------------------     | ------------ |
