@@ -13,3 +13,7 @@ The following are default roles added by the evaluation library for specific ele
 | `input[type=password]` | `textbox`    |
 | `input[type=time]`     | `textbox`    |
 | `input[type=week]`     | `textbox`    |
+| `form[accname]`        | `form`       |
+| `form`                 | `generic`    |
+
+NOTE: The `form` element should have the same conditional as the `section` element for being a landmark, essentially having a defined accessible name. 
