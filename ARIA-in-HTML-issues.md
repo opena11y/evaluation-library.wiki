@@ -1,9 +1,15 @@
 ## Default role changes
 
 Some of the roles for interactive `input` elements do not have a default role in ARIA in HTML specification.
-The following are default roles added by the evaluation library for specific elements.
+The following are default roles added by the evaluation library for specific elements, so the evaluation library considers them something that needs to be labelled.
 
 | Element            | default role |
 | ------------------ | ----------- |
 | `input[type=file]` | `button`    |
-| `input[type=file]` | `button`    |
+| `input[type=color]` | `textbox`    |
+| `input[type=date]` | `textbox`    |
+| `input[type=datetime-local]` | `textbox`    |
+| `input[type=month]` | `textbox`    |
+| `input[type=password]` | `textbox`    |
+| `input[type=time]` | `textbox`    |
+| `input[type=week]` | `textbox`    |
