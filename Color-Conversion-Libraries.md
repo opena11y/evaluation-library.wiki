@@ -1,5 +1,5 @@
 
-| Library       | Version       | Issues        | Last Updated |
+| Library       | Version       | Issues        | Last Updated |. Developers |
 | ------------- | ------------- | ------------- | ------------- | 
-| [Colore JS](https://colore.mallikcheripally.com/) | 1.4.3 | 0 | 12/25 |
+| [Colore JS](https://colore.mallikcheripally.com/) | 1.4.3 | 0 | 12/25 |. 1 |
 | Cell 1, Row 2 | Cell 1, Row 2 |
